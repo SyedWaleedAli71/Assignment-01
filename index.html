@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Independence Day</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Happy Independence Day</h1>
+    <h1>Independence Day of Pakistan (14th August)</h1>
+    <!-- <h1>Waleed</h1> -->
+    <div class="para">
+        <p>
+            Independence Day is one of the most significant and proud moments in the <span><i> <strong>History of Pakistan.</strong> </i></span>
+            <br /> Every year, on <span><b>14th August,</b></span> the people of Pakistan celebrate the day when their beloved country came into being in 1947. <br /> It marks the end of British rule in the Indian subcontinent and the realization of the
+            dream of a separate homeland for <br /> Muslims under the leadership of
+            <span><em><strong>Quaid-e-Azam Muhammad Ali Jinnah</strong></em></span> . The struggle for independence was not easy. <br /> Countless sacrifices were made by our ancestors, who endured hardships, imprisonment, and even martyrdom to achieve
+            <i>freedom.</i> <br /> The partition of the subcontinent was a turning point in history, as millions migrated to the new homeland, <b>Pakistan,</b> <br /> with hopes of living a life based on freedom, justice, and <span><em>Islamic</em></span>            values. Every year,
+            <b>Independence Day</b> is celebrated with great enthusiasm and love. <br /> The day begins with special prayers for the progress and prosperity of the country. The <i>national flag</i> is hoisted on government buildings, schools, and homes.
+            <br /> People decorate their streets with flags, lights, and buntings. Special ceremonies are held, including parades, cultural programs, <br /> and speeches to remind everyone of the sacrifices made for independence.
+            <strong>Independence Day</strong> is not just about celebrations—it is also a reminder of our duties. <br /> It teaches us that we must remain united, work hard, and play our role in making <b>Pakistan </b> strong and prosperous. As citizens,
+            <br /> we must uphold the values of honesty, discipline, and patriotism. In conclusion,
+            <span><strong><em>14th August</em></strong></span> is more than a national holiday; it is a day of pride, <br /> reflection, and responsibility. We must honor the sacrifices of our forefathers by contributing to the development of our nation
+            and ensuring that <br />
+            <em>Pakistan</em> continues to progress as a free and sovereign country.
+        </p>
+    </div>
+    <h1>Syed Waleed Ali</h1>
+</body>
+
+</html>
+
+<!--  -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Independence Day</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #0d2d1b;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        /* Waving Flag */
+        
+        .flag {
+            width: 200px;
+            height: 120px;
+            background: linear-gradient(to right, green 70%, white 30%);
+            position: relative;
+            animation: wave 2s infinite ease-in-out;
+            border: 2px solid white;
+            z-index: 2;
+        }
+        
+        .moon {
+            position: absolute;
+            top: 30%;
+            left: 60%;
+            width: 35px;
+            height: 35px;
+            background: white;
+            border-radius: 50%;
+            box-shadow: -8px 0 0 green;
+        }
+        
+        .star {
+            position: absolute;
+            top: 35%;
+            left: 72%;
+            color: white;
+            font-size: 20px;
+        }
+        
+        @keyframes wave {
+            0% {
+                transform: rotate(0deg);
+            }
+            50% {
+                transform: rotate(2deg);
+            }
+            100% {
+                transform: rotate(0deg);
+            }
+        }
+        /* Text Animation */
+        
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #00ff88, white, #00ff88);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientMove 3s infinite linear;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 10px rgba(0, 255, 136, 0.4);
+            margin-top: 20px;
+            z-index: 2;
+        }
+        
+        @keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        /* Confetti */
+        
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            animation: fall 3s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+        /* Fireworks Canvas */
+        
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="flag">
+        <div class="moon"></div>
+        <div class="star">★</div>
+    </div>
+
+    <h1>Happy Independence Day</h1>
+
+    <script>
+        // Confetti generator
+        for (let i = 0; i < 50; i++) {
+            let confetti = document.createElement("div");
+            confetti.classList.add("confetti");
+            document.body.appendChild(confetti);
+            confetti.style.left = Math.random() * window.innerWidth + "px";
+            confetti.style.background = ["#00ff88", "white", "red", "yellow"][Math.floor(Math.random() * 4)];
+            confetti.style.animationDuration = (Math.random() * 2 + 2) + "s";
+            confetti.style.animationDelay = Math.random() + "s";
+        }
+
+        // Fireworks animation
+        const canvas = document.getElementById('fireworks');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        class Firework {
+            constructor(x, y, colors) {
+                this.x = x;
+                this.y = y;
+                this.particles = [];
+                this.colors = colors;
+                for (let i = 0; i < 50; i++) {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = Math.random() * 4 + 2;
+                    this.particles.push({
+                        x: this.x,
+                        y: this.y,
+                        dx: Math.cos(angle) * speed,
+                        dy: Math.sin(angle) * speed,
+                        life: 100
+                    });
+                }
+            }
+            update() {
+                this.particles.forEach(p => {
+                    p.x += p.dx;
+                    p.y += p.dy;
+                    p.dy += 0.05;
+                    p.life--;
+                });
+            }
+            draw() {
+                this.particles.forEach(p => {
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+                    ctx.fillStyle = this.colors[Math.floor(Math.random() * this.colors.length)];
+                    ctx.fill();
+                });
+            }
+        }
+
+        let fireworks = [];
+
+        function animateFireworks() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            fireworks.forEach((fw, i) => {
+                fw.update();
+                fw.draw();
+                fw.particles = fw.particles.filter(p => p.life > 0);
+                if (fw.particles.length === 0) fireworks.splice(i, 1);
+            });
+            requestAnimationFrame(animateFireworks);
+        }
+
+        setInterval(() => {
+            const x = Math.random() * canvas.width;
+            const y = Math.random() * canvas.height / 2;
+            const colors = ["#00ff88", "white", "#ff0000", "#ffff00"];
+            fireworks.push(new Firework(x, y, colors));
+        }, 800);
+
+        animateFireworks();
+    </script>
+
+</body>
+
+</html> -->
